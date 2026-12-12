@@ -1,0 +1,11 @@
+﻿
+D:\Engineering\PropEx\frontend\src\components\agent\AgentLeads.tsx
+  43:5  warning  Unused eslint-disable directive (no problems were reported from 'react-hooks/exhaustive-deps')
+  46:8  warning  React Hook useEffect has a missing dependency: 'fetchLeads'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+D:\Engineering\PropEx\frontend\src\components\agent\AgentListings.tsx
+  59:19  error  'response' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+Γ£û 3 problems (1 error, 2 warnings)
+  0 errors and 1 warning potentially fixable with the `--fix` option.
+
